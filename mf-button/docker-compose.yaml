@@ -1,0 +1,9 @@
+services:
+    mfremote:
+        build:
+            context: .
+            args:
+              APP_UID: 1000
+        container_name: mfremote
+        ports:
+        - "8081:80"

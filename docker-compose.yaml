@@ -1,0 +1,10 @@
+services:
+    mf-demo:
+        build:
+            context: .
+            args:
+              MF_BUTTON_URL: "http://localhost:8080/mf-button/assets/remoteEntry.js"
+              ARG APP_UID: 1000
+        container_name: mf-demo
+        ports:
+        - "8080:80"
